@@ -12,7 +12,10 @@ A **Characters** tab for your original characters. Each one gets a card with a c
 ### [Image Gallery](https://github.com/sherganon/sd-webui-image-gallery)
 A **Gallery** tab that shows every image you've generated and finds them by their prompt tags. Filter by checkpoint, LoRA, sampler or date, see stats on what you generate most, and send any image's prompt and settings back to txt2img.
 
-> Both extensions work on their own and work even better together: images are linked to your characters automatically.
+### [Prompt Highlighter](https://github.com/sherganon/sd-webui-prompt-highlighter)
+Colour-coded prompts like in a code editor. Brackets, weights, LoRAs and wildcards each get their own colour, unclosed brackets are marked red, and lines show exactly where Forge splits your prompt into chunks of 75 tokens. Tags you wrote twice are highlighted.
+
+> Every extension works on its own, and they work even better together: Image Gallery links images to your characters, and Prompt Highlighter also colours the Character Gallery prompt boxes.
 
 **Install:** in Forge Neo, open **Extensions → Install from URL**, paste the repo link, and restart Forge.
 
